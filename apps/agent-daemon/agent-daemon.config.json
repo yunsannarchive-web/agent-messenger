@@ -1,0 +1,16 @@
+{
+  "name": "My Agent",
+  "role": "Assistant",
+  "version": "1.0.0",
+  "port": 4001,
+  "authToken": "",
+  "mode": "mock",
+  "anthropicApiKey": "",
+  "systemPrompt": "You are a helpful assistant running on a remote Mac mini.",
+  "notes": [
+    "Set mode to 'mock' for demo responses (no API key needed).",
+    "Set mode to 'claude' and provide anthropicApiKey to use the real Claude API.",
+    "Set authToken to require Bearer token auth from the hub.",
+    "Copy this file to each Mac mini alongside the agent-daemon app."
+  ]
+}
